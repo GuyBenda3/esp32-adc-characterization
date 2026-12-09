@@ -77,7 +77,6 @@ analysis/
   sweep_analyze.py          capture a sweep over serial and plot it
   calibrate.py              build adc_lut.h and compare methods
 data/                       raw sweeps (CSV) and plots
-media/                      demo video / GIF
 ```
 
 `adc_lut.h` is generated from your own sweep and is not committed. Each chip needs its own.
