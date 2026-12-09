@@ -2,7 +2,13 @@
 
 Measuring how far the ESP32's built-in 12-bit ADC is from ideal, finding where the errors come from, and correcting them with a lookup-table calibration, using only the chip itself: its 8-bit DAC drives the ADC through a single loopback wire.
 
-![Live demo: naive, eFuse and LUT readings on the OLED](media/demo.gif)
+
+
+
+https://github.com/user-attachments/assets/82d47b48-48fc-4d76-a3c3-3defeaccb12d
+
+
+
 
 ## Results at a glance
 
