@@ -46,7 +46,7 @@ ADC1 is used on purpose: ADC2 cannot be used while Wi-Fi is active.
 
 ![Transfer curve, deviation from a linear fit, and noise](data/sweep_cal.png)
 
-- **Dead zone at the bottom.** The ADC reads exactly 0 (with zero noise) for DAC codes 0–3. Voltages below roughly 100 mV are invisible to it. In this region the eFuse function still returns about 142 mV: that is the calibration's offset, not a measurement.
+- **Dead zone at the bottom.** The ADC reads at or near 0, with very low noise, for DAC codes 0–3. Voltages below roughly 100 mV are invisible to it. In this region the eFuse function still returns about 142 mV: that is the calibration's offset, not a measurement.
 - **Upper-range nonlinearity.** Above about DAC code 210 the reading bends upward, away from the line, by up to ~240 LSB, and it saturates at 4095 around code 252.
 - **Mid-range linearity.** Over DAC codes ~9–205, the deviation from a straight line stays within about ±18 LSB.
 - **Periodic steps every 64 DAC codes.** There are sharp downward steps at DAC codes 64 and 192 (and possibly a smaller one at 128), with a sawtooth pattern between them. The ADC readings at these points are not special values for the ADC, so the steps are more likely to come from the DAC's major-carry transitions (e.g. 63 → 64 = `0b00111111` → `0b01000000`). This is a hypothesis, not yet confirmed independently.
