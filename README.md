@@ -4,8 +4,8 @@ Measuring how far the ESP32's built-in 12-bit ADC is from ideal, finding where t
 
 
 
+https://github.com/user-attachments/assets/6f179d7b-0a5a-4b43-8e05-bccf72fe4b87
 
-https://github.com/user-attachments/assets/82d47b48-48fc-4d76-a3c3-3defeaccb12d
 
 *Turning the potentiometer sweeps the DAC. The bottom row (LUT) stays close to zero error while the naive and eFuse rows drift. At DAC code 0 all methods are off because the ADC's dead zone hides voltages below ~100 mV.*
 
